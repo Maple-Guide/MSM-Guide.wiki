@@ -17,16 +17,18 @@ Phy Atk user buffs 物理攻击使用者备药
 ![3](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/51f203d5-47e5-4f99-aa15-6f33ec6a7baa)
 
 Stages - [B1]
+
 Laser “ X “ / 雷射 “X “
 ![4](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/4e0dc607-0ed0-482b-907e-0f81924a296e)
 
 Laser “ + “ / 雷射 ”+ “
 ![5](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/68efe78d-8869-4def-a5a3-e9ad069c0690)
 
-bots 机器人
+Bots 机器人
+
 ![6](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/c25a9a6c-bb62-4fa9-8b6b-8af028b8d53a)
 
-If get stunned, try use ACP first, if ACP can’t cure, wait for bishop to dispel. 如果被晕，可以试试万能药解，解不了就等主教
+If you get stunned, try to use All Cure Potion(ACP) first, if ACP can’t cure, wait for bishop to dispel. 如果被晕，可以试试万能药解，解不了就等主教
 ![7](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/cf94d7a5-b1f9-4e8a-9df5-8ca1bda00f91)
 
 Portal Movement 走传送门:
@@ -37,7 +39,8 @@ Whoever have teleport, can do it easier 有瞬移的朋友们可以简单点:
 ![10](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/ccf5cc7f-90aa-4044-a7eb-6335e8776954)
 ![11](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/d9b9cd12-3c78-4649-a048-17e3e3a15687)
 
-Stages - [B2]
+Stages - [B2 & B3]
+
 Please swap in power elixir to HP slot !! 放上超水！！
 
 Remember tap on [ Fair trade ] once go b2 !!! 记得一去到B2 & B3 要重新开 [ 等价交换 ] !!!
