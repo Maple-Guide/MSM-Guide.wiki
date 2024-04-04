@@ -1,1 +1,1 @@
-LOTUS
+LOTUS - https://github.com/Maple-Guide/MSM-Guide/wiki/Lotus%E2%80%90Basics
