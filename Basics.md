@@ -28,7 +28,7 @@ Bots 机器人
 
 ![6](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/c25a9a6c-bb62-4fa9-8b6b-8af028b8d53a)
 
-If you get stunned, try to use All Cure Potion(ACP) first, if ACP can’t cure, wait for bishop to dispel. 如果被晕，可以试试万能药解，解不了就等主教
+If you get stunned, try to use All Cure Potion(ACP) first, if ACP can’t cure, wait for bishop to dispel.如果被晕，可以试试万能药解，解不了就等主教
 ![7](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/cf94d7a5-b1f9-4e8a-9df5-8ca1bda00f91)
 
 Portal Movement 走传送门:
