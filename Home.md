@@ -1,1 +1,1 @@
-Welcome to the MSM-Lotus-Guide wiki!
+Welcome to the MSM-Commander-Guide wiki!
