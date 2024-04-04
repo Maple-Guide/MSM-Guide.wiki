@@ -32,10 +32,13 @@ If you get stunned, try to use All Cure Potion(ACP) first, if ACP can’t cure, 
 ![7](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/cf94d7a5-b1f9-4e8a-9df5-8ca1bda00f91)
 
 Portal Movement 走传送门:
+
+Before Portal
 ![8](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/1c8973e4-21a3-4ad4-a775-cd38bed171cf)
+After Portal
+![9](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/8c0be04f-6165-41fe-be59-74545152acef)
 
 Whoever have teleport, can do it easier 有瞬移的朋友们可以简单点:
-![9](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/8c0be04f-6165-41fe-be59-74545152acef)
 ![10](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/ccf5cc7f-90aa-4044-a7eb-6335e8776954)
 ![11](https://github.com/Maple-Guide/MSM-Lotus-Guide/assets/165978388/d9b9cd12-3c78-4649-a048-17e3e3a15687)
 
